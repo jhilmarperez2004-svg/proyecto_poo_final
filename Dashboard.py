@@ -1,3 +1,7 @@
+#Tarea: Adaptacion de Proyecto
+#Autor: Jitmar Jhoel Perez
+#Notificacion: Se personalizo el menu y se ajustaron las rutas
+
 import os
 import subprocess
 
@@ -36,7 +40,7 @@ def mostrar_menu():
     }
 
     while True:
-        print("\nMenu Principal - Dashboard")
+        print("\nMenu Principal - Dashboard de Jitmar Perez POO")
         # Imprime las opciones del menú principal
         for key in unidades:
             print(f"{key} - {unidades[key]}")
